@@ -1,0 +1,14 @@
+{
+  "name": "whatsapp-bot",
+  "version": "1.0.0",
+  "description": "WhatsApp automation bot with Telegram control",
+  "main": "bridge.js",
+  "scripts": {
+    "start": "python s4.py"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.7.0",
+    "qrcode": "^1.5.3",
+    "express": "^4.18.2"
+  }
+}
